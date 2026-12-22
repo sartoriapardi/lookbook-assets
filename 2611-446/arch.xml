@@ -1,0 +1,43 @@
+<t t-name="pardi.lookbook_2611_446">&lt;!DOCTYPE html&gt;
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, nofollow"/>
+<title>PARDI · Su selección</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&amp;display=swap"/>
+<link rel="stylesheet" href="__CSS__"/></head>
+<body>
+<script><![CDATA[window.PL=(function(){
+const WA = 'https://wa.me/525640093033?text=';
+const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026' };
+const PRENDAS = [
+  { id:'saco-n785027', corto:'Saco recto, azul marino', tipo:'Saco', nombre:'Saco desestructurado de dos botones', mill:'Loro Piana', tela:'N785027',
+    fotos:[],
+    specs:[['Frente','Recto, dos botones'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Tejido','Loro Piana · N785027, jersey']] },
+  { id:'saco-marfil', corto:'Saco recto, marfil', tipo:'Saco', nombre:'Saco recto de solapa punta de lanza', mill:'Loro Piana', tela:'N772021',
+    fotos:[
+      {src:'__IMG:saco-marfil-1.jpg__', alt:'Saco recto marfil de solapa punta de lanza, dos botones y bolsillos al filo, visto de frente', nombre:'La prenda'},
+      {src:'__IMG:saco-marfil-2.jpg__', alt:'Saco marfil abierto sobre polo tejido arena, jeans azul medio y mocasines de ante café, de cuerpo entero', nombre:'El look'},
+      {src:'__IMG:tela-n772021-pliegues.jpg__', alt:'Tejido Loro Piana N772021, sarga lisa color marfil, en pliegues', nombre:'El tejido'}
+    ],
+    specs:[['Frente','Recto, dos botones'],['Solapa','Punta de lanza'],['Bolsillos','Al filo'],['Bolsillo de pecho','Barchetta'],['Forro','Un cuarto'],['Tejido','Loro Piana · N772021']],
+    look:[['Punto','Polo tejido en arena','Punto fino de manga larga','__IMG:look-polo.jpg__'],['Pantalón','Mezclilla azul medio','Lavado uniforme, pierna recta','__IMG:look-jeans.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-lopez.jpg__']]
+  },
+  { id:'sobrecamisa', tipo:'Sobrecamisa', nombre:'Sobrecamisa de dos bolsillos', corto:'Sobrecamisa', mill:'Loro Piana', tela:'N776028',
+    fotos:[
+      {src:'__IMG:sobrecamisa-1.jpg__', alt:'Sobrecamisa azul de dos bolsillos de parche con cartera, vista de frente', nombre:'La prenda'},
+      {src:'__IMG:sobrecamisa-2.jpg__', alt:'Sobrecamisa azul abierta sobre punto crema, pantalón blanco roto y mocasines de ante café, de cuerpo entero', nombre:'El look'},
+      {src:'__IMG:tela-n776028-pliegues.jpg__', alt:'Tejido Loro Piana N776028, sarga azul jaspeada, en pliegues', nombre:'El tejido'}
+    ],
+    specs:[['Cuello','Clásico'],['Frente','Liso, botones a la vista'],['Bolsillos','De parche con flap'],['Puño','Un botón'],['Bajo','Recto, con aberturas'],['Botones','Madreperla teñida al tono'],['Tejido','Loro Piana · N776028']],
+    look:[['Punto','Cuello redondo en crema','Punto fino','__IMG:look-sc-punto.jpg__'],['Pantalón','Blanco roto','Pierna recta, sin cinturón','__IMG:look-sc-pantalon.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-sc-calzado.jpg__']] },
+  { id:'pantalon', tipo:'Pantalón', nombre:'Pantalón sin pinzas de raya cosida', corto:'Pantalón', mill:'Loro Piana', tela:'N765024',
+    fotos:[
+      {src:'__IMG:pantalon-1.jpg__', alt:'Pantalón café de raya diplomática, sin pinzas, visto de frente', nombre:'La prenda'},
+      {src:'__IMG:pantalon-2.jpg__', alt:'Pantalón café de raya diplomática con punto crema y mocasines de ante café, de cuerpo entero', nombre:'El look'},
+      {src:'__IMG:tela-n765024.jpg__', alt:'Tejido Loro Piana N765024, franela café con raya', nombre:'El tejido'}
+    ],
+    specs:[['Frente','Sin pinzas'],['Raya','Cosida'],['Pretina','Elástico en la espalda'],['Forro','Medio'],['Botones','Cuerno natural'],['Tejido','Loro Piana · N765024']],
+    look:[['Punto','Cuello redondo en crema','Punto grueso','__IMG:look-pt-punto.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-pt-calzado.jpg__']] }
+];
+return {WA:WA,PEDIDO:PEDIDO,PRENDAS:PRENDAS};})();]]></script>
+<script src="__JS__"></script>
+</body></html></t>
