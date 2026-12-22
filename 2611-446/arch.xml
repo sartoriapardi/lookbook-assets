@@ -7,7 +7,7 @@
 <body>
 <script><![CDATA[window.PL=(function(){
 const WA = 'https://wa.me/525640093033?text=';
-const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026', etiqueta:true };
+const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026', etiqueta:'__IMG:etiqueta.jpg__' };
 const PRENDAS = [
   { id:'saco-n785027', corto:'Saco recto, azul marino', tipo:'Saco', nombre:'Saco desestructurado de dos botones', mill:'Loro Piana', tela:'N785027',
     col:'Wish Double Jersey', texto:'Saco desestructurado en Wish Double Jersey de Loro Piana, lana Super 170’s con raya tono sobre tono. Sin forro ni entretela, cae con la soltura de un cárdigan y conserva la línea de un saco.',
