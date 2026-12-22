@@ -38,6 +38,7 @@ const PRENDAS = [
     specs:[['Cuello','Clásico'],['Frente','Liso, botones a la vista'],['Bolsillos','De parche con flap'],['Puño','Un botón'],['Bajo','Recto, con aberturas'],['Botones','Madreperla teñida al tono'],['Tejido','Loro Piana · N776028']],
     look:[['Punto','Cuello redondo en crema','Punto fino','__IMG:look-sc-punto.jpg__'],['Pantalón','Blanco roto','Pierna recta, sin cinturón','__IMG:look-sc-pantalon.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-sc-calzado.jpg__']] },
   { id:'pantalon', tipo:'Pantalón', nombre:'Pantalón sin pinzas de raya cosida', corto:'Pantalón', mill:'Loro Piana', tela:'N765024',
+    col:'Favola', datos:'95 % lana, 5 % cashmere · 320 g por metro',
     fotos:[
       {src:'__IMG:pantalon-1.jpg__', alt:'Pantalón café de raya diplomática, sin pinzas, visto de frente', nombre:'La prenda'},
       {src:'__IMG:pantalon-2.jpg__', alt:'Pantalón café de raya diplomática con punto crema y mocasines de ante café, de cuerpo entero', nombre:'El look'},
