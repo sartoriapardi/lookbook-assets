@@ -11,7 +11,7 @@ const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 20
 const PRENDAS = [
   { id:'saco-n785027', corto:'Saco recto, azul marino', tipo:'Saco', nombre:'Saco desestructurado de dos botones', mill:'Loro Piana', tela:'N785027',
     fotos:[],
-    specs:[['Frente','Recto, dos botones'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Tejido','Loro Piana · N785027, jersey']] },
+    specs:[['Frente','Recto, dos botones'],['Solapa','En escuadra'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Botones','Concha natural teñida al tono'],['Tejido','Loro Piana · N785027, jersey']] },
   { id:'saco-marfil', corto:'Saco recto, marfil', tipo:'Saco', nombre:'Saco recto de solapa punta de lanza', mill:'Loro Piana', tela:'N772021',
     fotos:[
       {src:'__IMG:saco-marfil-1.jpg__', alt:'Saco recto marfil de solapa punta de lanza, dos botones y bolsillos al filo, visto de frente', nombre:'La prenda'},
