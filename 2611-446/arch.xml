@@ -10,7 +10,12 @@ const WA = 'https://wa.me/525640093033?text=';
 const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026' };
 const PRENDAS = [
   { id:'saco-n785027', corto:'Saco recto, azul marino', tipo:'Saco', nombre:'Saco desestructurado de dos botones', mill:'Loro Piana', tela:'N785027',
-    fotos:[],
+    fotos:[
+      {src:'__IMG:saco-azul-1.jpg__', alt:'Saco desestructurado azul marino de raya tenue, dos botones y bolsillos de parche, visto de frente', nombre:'La prenda'},
+      {src:'__IMG:saco-azul-2.jpg__', alt:'Saco azul marino abierto sobre punto gris, pantalón de franela gris y mocasines de ante café, de cuerpo entero', nombre:'El look'},
+      {src:'__IMG:tela-n785027.jpg__', alt:'Tejido Loro Piana N785027, jersey azul marino con raya tenue', nombre:'El tejido'}
+    ],
+    look:[['Punto','Cuello redondo en gris','Punto fino','__IMG:look-sa-punto.jpg__'],['Pantalón','Franela gris','Pierna recta, sin cinturón','__IMG:look-sa-pantalon.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-sa-calzado.jpg__']],
     specs:[['Frente','Recto, dos botones'],['Solapa','En escuadra'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Botones','Concha natural teñida al tono'],['Tejido','Loro Piana · N785027, jersey']] },
   { id:'saco-marfil', corto:'Saco recto, marfil', tipo:'Saco', nombre:'Saco recto de solapa punta de lanza', mill:'Loro Piana', tela:'N772021',
     fotos:[
