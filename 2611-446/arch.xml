@@ -2,24 +2,26 @@
 <html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, nofollow"/>
 <title>PARDI · Su selección</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&amp;display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&amp;family=Josefin+Sans:wght@400&amp;display=swap"/>
 <link rel="stylesheet" href="__CSS__"/></head>
 <body>
 <script><![CDATA[window.PL=(function(){
 const WA = 'https://wa.me/525640093033?text=';
-const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026' };
+const PEDIDO = { folio:'2611-446', cliente:'__CLIENTE__', fecha:'16 diciembre 2026', etiqueta:true };
 const PRENDAS = [
   { id:'saco-n785027', corto:'Saco recto, azul marino', tipo:'Saco', nombre:'Saco desestructurado de dos botones', mill:'Loro Piana', tela:'N785027',
-    col:'Wish Double Jersey', datos:'88 % lana Super 170’s, 12 % poliamida · 340 g por metro',
+    col:'Wish Double Jersey', texto:'Saco desestructurado en Wish Double Jersey de Loro Piana, lana Super 170’s con raya tono sobre tono. Sin forro ni entretela, cae con la soltura de un cárdigan y conserva la línea de un saco.',
+    datos:'88 % lana Super 170’s, 12 % poliamida · 340 g por metro',
     fotos:[
       {src:'__IMG:saco-azul-1.jpg__', alt:'Saco desestructurado azul marino de raya tenue, dos botones y bolsillos de parche, visto de frente', nombre:'La prenda'},
       {src:'__IMG:saco-azul-2.jpg__', alt:'Saco azul marino abierto sobre punto gris, pantalón de franela gris y mocasines de ante café, de cuerpo entero', nombre:'El look'},
       {src:'__IMG:tela-n785027-pliegues.jpg__', alt:'Tejido Loro Piana N785027, jersey azul marino con raya tenue, en pliegues', nombre:'El tejido'}
     ],
     look:[['Punto','Cuello redondo en gris','Punto fino','__IMG:look-sa-punto.jpg__'],['Pantalón','Franela gris','Pierna recta, sin cinturón','__IMG:look-sa-pantalon.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-sa-calzado.jpg__']],
-    specs:[['Frente','Recto, dos botones'],['Solapa','En escuadra'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Botones','Concha natural teñida al tono'],['Tejido','Loro Piana · N785027, jersey']] },
+    specs:[['Frente','Recto, dos botones'],['Solapa','En escuadra'],['Construcción','Desestructurada'],['Bolsillos','De parche'],['Bolsillo de pecho','Barchetta'],['Forro','Solo en mangas'],['Botones','Madreperla teñida al tono'],['Tejido','Loro Piana · N785027, jersey']] },
   { id:'saco-marfil', corto:'Saco recto, marfil', tipo:'Saco', nombre:'Saco recto de solapa punta de lanza', mill:'Loro Piana', tela:'N772021',
-    col:'Cashpima', datos:'77 % algodón, 14 % cashmere, 9 % seda · 240 g por metro',
+    col:'Cashpima', texto:'Saco recto en Cashpima de Loro Piana, una sarga de algodón, cashmere y seda en marfil cálido. Solapa punta de lanza y un cuarto de forro: ligero en el cuerpo.',
+    datos:'77 % algodón, 14 % cashmere, 9 % seda · 240 g por metro',
     fotos:[
       {src:'__IMG:saco-marfil-1b.jpg__', alt:'Saco recto marfil de solapa punta de lanza, dos botones y bolsillos al filo, visto de frente', nombre:'La prenda'},
       {src:'__IMG:saco-marfil-2b.jpg__', alt:'Saco marfil abierto sobre polo tejido arena, jeans azul medio y mocasines de ante café, de cuerpo entero', nombre:'El look'},
@@ -29,7 +31,8 @@ const PRENDAS = [
     look:[['Punto','Polo tejido en arena','Punto fino de manga larga','__IMG:look-polo-b.jpg__'],['Pantalón','Mezclilla azul medio','Lavado uniforme, pierna recta','__IMG:look-jeans-b.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-lopez-b.jpg__']]
   },
   { id:'sobrecamisa', tipo:'Sobrecamisa', nombre:'Sobrecamisa de dos bolsillos', corto:'Sobrecamisa', mill:'Loro Piana', tela:'N776028',
-    col:'Cashmere Award', datos:'100 % cashmere',
+    col:'Cashmere Award', texto:'Sobrecamisa en Cashmere Award de Loro Piana, cashmere puro en azul jaspeado. Corte de camisa, dos bolsillos de parche y botones de madreperla teñidos al tono; se lleva abierta, como una capa más.',
+    datos:'100 % cashmere',
     fotos:[
       {src:'__IMG:sobrecamisa-1.jpg__', alt:'Sobrecamisa azul de dos bolsillos de parche con cartera, vista de frente', nombre:'La prenda'},
       {src:'__IMG:sobrecamisa-2.jpg__', alt:'Sobrecamisa azul abierta sobre punto crema, pantalón blanco roto y mocasines de ante café, de cuerpo entero', nombre:'El look'},
@@ -38,7 +41,8 @@ const PRENDAS = [
     specs:[['Cuello','Clásico'],['Frente','Liso, botones a la vista'],['Bolsillos','De parche con flap'],['Puño','Un botón'],['Bajo','Recto, con aberturas'],['Botones','Madreperla teñida al tono'],['Tejido','Loro Piana · N776028']],
     look:[['Punto','Cuello redondo en crema','Punto fino','__IMG:look-sc-punto.jpg__'],['Pantalón','Blanco roto','Pierna recta, sin cinturón','__IMG:look-sc-pantalon.jpg__'],['Calzado','Mocasín de ante café','Penny loafer de suela fina','__IMG:look-sc-calzado.jpg__']] },
   { id:'pantalon', tipo:'Pantalón', nombre:'Pantalón sin pinzas de raya cosida', corto:'Pantalón', mill:'Loro Piana', tela:'N765024',
-    col:'Favola', datos:'95 % lana, 5 % cashmere · 320 g por metro',
+    col:'Favola', texto:'Pantalón sin pinzas en Favola de Loro Piana, franela de lana y cashmere con raya de gis. La raya va cosida y la pretina lleva elástico en la espalda: se ve formal y se siente cómodo.',
+    datos:'95 % lana, 5 % cashmere · 320 g por metro',
     fotos:[
       {src:'__IMG:pantalon-1.jpg__', alt:'Pantalón café de raya diplomática, sin pinzas, visto de frente', nombre:'La prenda'},
       {src:'__IMG:pantalon-2.jpg__', alt:'Pantalón café de raya diplomática con punto crema y mocasines de ante café, de cuerpo entero', nombre:'El look'},
