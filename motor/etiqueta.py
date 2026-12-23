@@ -22,8 +22,6 @@ def render(art_path, out_path, W=2400, H=1600, frac=0.56, seed=7):
     sh=np.roll(np.roll(ms,2,0),2,1); sh=np.asarray(Image.fromarray((sh*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6))).astype(np.float32)/255
     lab=ground*(1-0.55*sh[...,None]); lab=lab*(1-ms[...,None])+thread*ms[...,None]
     # dobleces en los extremos
-    fw=int(lw*0.035); f=np.ones(lw,np.float32); f[:fw]=0.82; f[-fw:]=0.82; f[fw-2:fw+1]=1.25; f[-fw-1:-fw+2]=1.25
-    lab*=f[None,:,None]
     # luz suave desde la izquierda y borde
     lab*=(1.06-0.12*(x/lw))[...,None]
     e=np.minimum.reduce([y,lh-1-y]); lab*=np.clip(0.80+e/6,0,1)[...,None]
