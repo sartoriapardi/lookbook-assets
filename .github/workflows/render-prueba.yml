@@ -1,0 +1,27 @@
+name: Renders · prueba de conexión
+on:
+  push:
+    branches: [main]
+    paths: ["motor/render_prueba.py", ".github/workflows/render-prueba.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: render-prueba
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Generar imagen de prueba
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python motor/render_prueba.py
+      - name: Guardar resultado
+        run: |
+          git config user.name "pardi-robot"
+          git config user.email "robot@sartoriapardi.com"
+          git add renders/_prueba
+          git commit -m "Renders: resultado de la prueba de conexión" || exit 0
+          git push
